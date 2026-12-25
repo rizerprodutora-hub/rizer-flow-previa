@@ -1,0 +1,36 @@
+/* Abertura das páginas de serviço. Desenho da abertura de /rizer-flow-previa/rizer/rai/marca + fundo do link da bio. */
+@font-face{font-family:Archivo;src:url(/rizer-flow-previa/rizer/sv/archivo.woff2) format("woff2");font-weight:300 800;font-stretch:62% 125%;font-display:swap}
+.sv-hero{position:relative;overflow:hidden;background:#09090a;color:#eeede9;font-family:Archivo,system-ui,sans-serif;padding:104px 0 56px;isolation:isolate}
+.sv-fundo{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(90% 60% at 70% 0,#34363c,#09090a 75%)}
+.sv-fundo #bgfx{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sv-r{position:absolute;left:50%;top:50%;height:118%;translate:-50% -50%;rotate:-8deg;overflow:visible;animation:svRespira 14s ease-in-out infinite}
+@keyframes svRespira{50%{transform:scale(1.05)}}
+.sv-r path{fill:none;vector-effect:non-scaling-stroke;stroke-linejoin:round;transform-origin:50% 50%;transform-box:fill-box}
+.sv-r .l1{stroke:rgba(255,255,255,.26);stroke-width:1.2}.sv-r .l2{stroke:rgba(255,255,255,.12);transform:scale(1.12)}.sv-r .l3{stroke:rgba(255,255,255,.07);transform:scale(1.26)}
+.sv-r .l4{stroke:#fff;stroke-width:2.4;stroke-dasharray:.07 .93;animation:svCorre 7s linear infinite}
+@keyframes svCorre{to{stroke-dashoffset:-1}}
+.sv-grade{display:grid;gap:26px}
+.sv-grade>*{min-width:0}
+.sv-nome{margin:0 0 12px;font-size:16px;font-weight:560;color:#d5d8df}
+.sv-hero h1{margin:0;font-family:inherit;font-size:clamp(42px,12.8vw,92px);line-height:.93;letter-spacing:-.06em;font-weight:690;font-stretch:108%;text-wrap:balance;color:#eeede9}
+.sv-sub{margin:18px 0 0;font-size:19px;line-height:1.4;letter-spacing:-.02em;color:#d5d8df;max-width:30em}
+.sv-ac{display:grid;gap:9px;margin-top:24px}
+.sv-bt{position:relative;display:flex;align-items:center;justify-content:space-between;height:58px;padding:0 9px 0 22px;border-radius:16px;font-weight:560;font-size:17px;letter-spacing:-.02em;text-decoration:none;overflow:hidden;transition:transform .4s cubic-bezier(.23,1,.32,1),border-color .3s}
+.sv-bt:active{transform:scale(.985)}
+.sv-bt:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.sv-bt1{background:linear-gradient(180deg,#fff,#bfc4cd);color:#0b0c0f;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 12px 30px -16px rgba(223,227,234,.9)}
+.sv-bt1 i{display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:rgba(0,0,0,.86);color:#fff}
+.sv-bt1 svg{width:20px;height:20px;transition:transform .4s}.sv-bt1:hover svg{transform:translateX(2px)}
+.sv-bt2{justify-content:center;padding:0 20px;background:rgba(9,9,10,.6);border:1px solid rgba(255,255,255,.22);color:#eeede9}
+.sv-bt2:hover{border-color:#fff}
+.sv-grade>img{width:112%;max-width:none;height:auto;margin-left:-6%;filter:drop-shadow(0 34px 40px rgba(0,0,0,.65)) brightness(1.18)}
+@media(min-width:900px){
+ .sv-hero{padding:96px 0 40px}
+ .sv-grade{grid-template-columns:1fr 1.12fr;align-items:center;min-height:min(640px,78vh);gap:40px}
+ .sv-hero h1{font-size:clamp(56px,6vw,86px)}
+ .sv-grade>img{margin-left:0;width:100%}
+ .sv-ac{grid-template-columns:auto auto;justify-content:start}.sv-bt1{min-width:270px}.sv-bt2{padding:0 28px}
+}
+@media(prefers-reduced-motion:reduce){.sv-r,.sv-r .l4{animation:none}.sv-bt,.sv-bt1 svg{transition:none}}
+/* tema claro: a abertura segue escura, então o menu ganha a barra clara para dar leitura */
+:root[data-theme="light"] .site-header:not(.scrolled){background:rgba(250,250,250,.94)}

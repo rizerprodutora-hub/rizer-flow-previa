@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>Rizer · Pacotes para o seu negócio</title>
+<meta name="description" content="Escolha o seu tipo de negócio, veja o pacote feito para ele e fale com a Rizer no WhatsApp.">
+<link rel="canonical" href="https://rizeroficial.com/nichos/">
+<meta name="theme-color" content="#050608">
+<link rel="icon" href="/rizer-flow-previa/rizer/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Inter;src:url(/rizer-flow-previa/rizer/fx/fonts/inter-var.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Bricolage;src:url(/rizer-flow-previa/rizer/fx/fonts/bricolage-var.woff2) format('woff2');font-weight:200 800;font-display:swap}
+:root{--preto:#050608;--branco:#F5F6F8;--prata:#C9CBD3;--cinza:rgba(240,242,247,.86);--azul:#3D7BFF;--verde:#1FCB7B;
+--vidro:rgba(255,255,255,.065);--vidro-2:rgba(255,255,255,.11);--borda:rgba(255,255,255,.14);
+--brilho:inset 0 1px 0 rgba(255,255,255,.22),inset 0 -1px 0 rgba(255,255,255,.04);--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--preto);color:var(--branco);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100dvh;overflow-x:hidden}
+.fundo{position:fixed;inset:0;z-index:0;pointer-events:none;
+background:radial-gradient(60vmax 50vmax at 85% -10%,rgba(61,123,255,.28),transparent 60%),radial-gradient(50vmax 40vmax at -10% 110%,rgba(31,203,123,.18),transparent 60%)}
+.fundo svg{position:absolute;right:-8vmax;top:50%;transform:translateY(-50%);height:120vmin;opacity:.07}
+main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:max(22px,env(safe-area-inset-top)) 20px 120px}
+.topo{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+.marca{display:flex;align-items:center;gap:10px;font-family:Bricolage;font-weight:700;letter-spacing:.02em;text-decoration:none;color:var(--branco)}
+.marca{display:block;width:44px;filter:drop-shadow(0 8px 20px rgba(0,0,0,.6))}.marca svg{display:block;width:100%;height:auto}
+.voltar{background:none;border:1px solid var(--borda);color:var(--cinza);border-radius:99px;padding:8px 14px;font:500 14px Inter;cursor:pointer;visibility:hidden}
+.voltar.on{visibility:visible}
+.progresso{height:3px;border-radius:3px;background:var(--vidro-2);margin-bottom:30px;overflow:hidden}
+.progresso i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--azul),var(--verde));transition:width .5s var(--ease)}
+.etapa{display:none;animation:entra .45s var(--ease)}
+.etapa.on{display:block}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.olho{font:600 12px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--verde);margin-bottom:12px}
+h1,h2{font-family:Inter;font-weight:800;letter-spacing:-.03em;line-height:1.04}
+h1{font-size:clamp(34px,7vw,56px);margin-bottom:14px}
+h2{font-size:clamp(26px,5.4vw,40px);margin-bottom:12px}
+.sub{color:var(--cinza);font-size:17px;line-height:1.5;margin-bottom:26px;max-width:560px}
+.grade{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
+.card{position:relative;text-align:left;background:var(--vidro);border:1px solid var(--borda);box-shadow:var(--brilho);border-radius:22px;padding:18px;color:var(--branco);cursor:pointer;
+text-decoration:none;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:transform .25s var(--ease),border-color .25s,background .25s;font:inherit}
+.card:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3);background:var(--vidro-2)}
+.card:focus-visible{outline:2px solid var(--verde);outline-offset:3px}
+.card .ic{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;margin-bottom:14px;color:var(--verde);background:rgba(31,203,123,.1);border:1px solid rgba(31,203,123,.28);box-shadow:var(--brilho)}
+.card .ic svg{width:24px;height:24px}
+.card b{display:block;font-size:18px;font-weight:700;margin-bottom:4px}
+.card span{color:var(--cinza);font-size:14px;line-height:1.4}
+.card.largo{grid-column:1/-1}
+.pacotes{display:grid;gap:12px}
+.pac{padding:20px}
+.pac .linha{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.pac .nome{font-size:19px;font-weight:800}
+.pac .preco{font-size:20px;font-weight:800;color:var(--verde);white-space:nowrap}
+.pac .preco small{font-size:13px;font-weight:500;color:var(--cinza)}
+.pac .desc{color:var(--cinza);font-size:14px;margin-bottom:12px}
+.pac ul{list-style:none;display:grid;gap:6px}
+.pac li{font-size:14px;line-height:1.4;padding-left:22px;position:relative}
+.pac li:before{content:"";position:absolute;left:2px;top:6px;width:10px;height:6px;border-left:2px solid var(--verde);border-bottom:2px solid var(--verde);transform:rotate(-45deg)}
+.pac .tag{position:absolute;top:-10px;right:16px;background:var(--verde);color:#04140c;font:800 11px Inter;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:99px}
+.pac.destaque{border-color:rgba(31,203,123,.55)}
+.port{margin:0 -20px 22px}
+.port-t{font-size:13px;color:var(--cinza);margin:0 20px 10px}
+.port-fila{display:flex;gap:10px;overflow-x:auto;padding:0 20px 6px;scrollbar-width:none}
+.port-fila::-webkit-scrollbar{display:none}
+.port-i{flex:0 0 42%;max-width:200px;aspect-ratio:4/5;border-radius:16px;overflow:hidden;border:1px solid var(--borda);background:var(--vidro);padding:0;cursor:zoom-in;scroll-snap-align:start}
+.port-i img{width:100%;height:100%;object-fit:cover;display:block}
+.zoom{position:fixed;inset:0;z-index:50;background:rgba(5,6,8,.92);display:grid;place-items:center;padding:24px;animation:entra .25s var(--ease);cursor:zoom-out}
+.zoom img{max-width:100%;max-height:88dvh;border-radius:16px}
+.zoom button{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:99px;border:1px solid var(--borda);background:var(--vidro-2);color:#fff;font-size:26px;cursor:pointer}
+.nota{color:var(--cinza);font-size:13px;line-height:1.5;margin-top:14px}
+.opcoes{display:grid;gap:10px}
+.opcoes .card{display:flex;align-items:center;gap:14px;padding:16px 18px}
+.opcoes .card .ic{margin:0;flex:none;width:40px;height:40px;border-radius:12px}
+label{display:block;font-weight:600;font-size:14px;margin:18px 0 8px}
+input,textarea{width:100%;background:var(--vidro);border:1px solid var(--borda);border-radius:16px;padding:15px 16px;color:var(--branco);font:16px Inter;box-shadow:var(--brilho)}
+input:focus,textarea:focus{outline:none;border-color:var(--verde)}
+textarea{min-height:110px;resize:vertical}
+.resumo{background:var(--vidro);border:1px solid var(--borda);border-radius:18px;padding:16px;margin:22px 0;font-size:14px;line-height:1.6;color:var(--prata)}
+.resumo b{color:var(--branco)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:22px;border:0;border-radius:99px;padding:18px 22px;background:var(--verde);color:#04140c;font:800 17px Inter;cursor:pointer;text-decoration:none;transition:transform .2s var(--ease),filter .2s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none}
+.btn svg{width:22px;height:22px}
+.erro{color:#ff8a7a;font-size:13px;margin-top:6px;display:none}
+@media (max-width:520px){.grade{grid-template-columns:1fr 1fr}.card{padding:15px}.card b{font-size:16px}h1{font-size:34px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* mesmo fundo e botões da home */
+.fundo{background:radial-gradient(90% 60% at 70% 0,#34363c,#09090a 75%)}#bgfx{position:absolute;inset:0;width:100%;height:100%}.fundo svg{opacity:.12}
+.olho{color:rgba(240,242,247,.8)!important;text-transform:none!important;letter-spacing:0!important;font-size:15px!important}
+.progresso i{background:linear-gradient(90deg,#c6cad3,#fff)}
+</style>
+</head>
+<body>
+<div class="fundo" aria-hidden="true"><canvas id="bgfx"></canvas><svg viewBox="-20 -20 334 471"><path fill="none" stroke="#fff" stroke-width="3" d="M25.3042 69.1743L25.3042 389.426L45.2307 429.692L67.3668 389.426L67.3668 215.582L67.3668 131.307L242.425 179.341L184.307 217.596L155.247 236.723L126.188 255.851L292.897 394.942L206.655 255.851L293.448 169.33L0 0L25.3042 69.1743Z"/></svg></div>
+<main>
+  <div class="topo">
+    <a class="marca" href="/rizer-flow-previa/rizer/" aria-label="Rizer, início"><svg class="cp-rlogo" viewBox="0 0 294 431" aria-hidden="true"><defs>
+<linearGradient id="lA" x1="141.792" y1="139.736" x2="70.2797" y2="435.24" gradientUnits="userSpaceOnUse"><stop stop-color="#1A1917"/><stop offset=".355" stop-color="#5F5F5F"/><stop offset=".64" stop-color="#383838"/><stop offset="1" stop-color="#313131"/></linearGradient>
+<linearGradient id="lB" x1="27.1255" y1="0" x2="221.525" y2="443.462" gradientUnits="userSpaceOnUse"><stop stop-color="#D0D5E0"/><stop offset=".195" stop-color="#F2F1F6"/><stop offset=".585" stop-color="#D7D6DB"/><stop offset=".78" stop-color="#9497A4"/><stop offset="1" stop-color="#909197"/></linearGradient>
+</defs><path d="M25.3732 70.5046V389.425L45.2306 430.243L74.5373 394.941V216.806V148.269L246.563 195.931L191.477 218.829L162.418 238.041L133.359 257.254L292.896 394.941L213.826 257.254L293.448 171.682L1.10303 1.10205L25.3732 70.5046Z" fill="url(#lA)"/><path d="M25.3042 69.1743V389.426L45.2307 429.692L67.3668 389.426V215.582V131.307L242.425 179.341L184.307 217.596L155.247 236.723L126.188 255.851L292.897 394.942L206.655 255.851L293.448 169.33L0 0L25.3042 69.1743Z" fill="url(#lB)"/></svg></a>
+    <button class="voltar" id="voltar" type="button">← Voltar</button>
+  </div>
+  <div class="progresso"><i id="barra"></i></div>
+
+  <!-- 1 · nicho -->
+  <section class="etapa on" data-e="1">
+    <p class="olho">Pacotes por segmento</p>
+    <h1>Qual é o seu negócio?</h1>
+    <p class="sub">Toque no seu segmento e veja o pacote que a Rizer montou para ele.</p>
+    <div class="grade" id="nichos"></div>
+  </section>
+
+  <!-- 2 · oferta -->
+  <section class="etapa" data-e="2">
+    <p class="olho" id="o-olho"></p>
+    <h2 id="o-titulo"></h2>
+    <p class="sub" id="o-sub"></p>
+    <div class="port"><p class="port-t" id="port-t"></p><div class="port-fila" id="port"></div></div>
+    <div class="pacotes" id="pacotes"></div>
+    <p class="nota" id="o-nota"></p>
+  </section>
+
+  <!-- 3 · faz sentido -->
+  <section class="etapa" data-e="3">
+    <p class="olho" id="s-olho"></p>
+    <h2>Esse pacote faz sentido para você?</h2>
+    <p class="sub">Sem compromisso. A resposta só ajuda a gente a já chegar com a conversa certa.</p>
+    <div class="opcoes" id="sentido"></div>
+  </section>
+
+  <!-- 4 · contato -->
+  <section class="etapa" data-e="4">
+    <p class="olho">Último passo</p>
+    <h2>Quem fala com a gente?</h2>
+    <label for="f-nome">Seu nome</label>
+    <input id="f-nome" autocomplete="given-name" placeholder="Seu nome">
+    <p class="erro" id="e-nome">Escreva seu nome.</p>
+    <label for="f-empresa">Nome do negócio e @ do Instagram</label>
+    <input id="f-empresa" placeholder="Ex.: Mercado Bom Preço, @mercadobompreco">
+    <label for="f-obs">Alguma observação? (opcional)</label>
+    <textarea id="f-obs" placeholder="Ex.: tenho 2 lojas, quero começar em janeiro, já tenho logo..."></textarea>
+    <div class="resumo" id="resumo"></div>
+    <a class="btn" id="enviar" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.4Z"/></svg>
+      Enviar no WhatsApp
+    </a>
+  </section>
+</main>
+
+<script src="/rizer-flow-previa/rizer/nichos/nichos.js?v=1"></script>
+<script src="/rizer-flow-previa/rizer/fundo-bio.js" defer></script>
+</body>
+</html>

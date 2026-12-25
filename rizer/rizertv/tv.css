@@ -1,0 +1,21 @@
+/* RizerTV: o mesmo site, nas cores da foto do perfil (amarelo, rosa e roxo), com o roxo mandando */
+:root{--accent:#a62bff;--accent-rgb:166,43,255;--accent-text:#c66bff;--accent-deep:#4b0d8f;--accent-electric:#e04bd8;--accent-highlight:#f7eaff;--accent-highlight-rgb:247,234,255;--gradient:linear-gradient(90deg,#a62bff,#ff2d8e,#a62bff);--bg:#060309;--bg-rgb:6,3,9;--surface:#150c1d;--card-tint:#1b1025;--surface-elevated:#24152f}
+:root[data-theme="light"]{--accent-text:#7a12bd;--accent-deep:#5b0f96;--accent-electric:#b32fd6;--accent-reflect:#b32fd6;--accent-highlight:#f7eaff;--bg:#fbf7ff;--bg-rgb:251,247,255;--surface:#fff;--card-tint:#fff;--surface-elevated:#fff}
+.tv .logo-mark-link,.tv-marca{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
+.tv-nome{font-size:1.15rem;font-weight:700;letter-spacing:-.02em}
+.tv-pe .container{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:26px 40px;padding-block:46px 110px}
+.tv-pe nav{display:flex;flex-wrap:wrap;gap:4px 24px}.tv-pe nav a{padding:12px 0;color:var(--text-dim);text-decoration:none}.tv-pe nav a:hover{color:var(--text)}
+.tv-pe p{flex-basis:100%;margin:0;color:var(--text-dim)}.tv-pe p a{color:var(--text)}
+.tv-marca .logo-mark{height:38px;width:auto}
+/* linhas do R e palavras de destaque, que eram azuis */
+:root{--grad-ice:linear-gradient(100deg,#ffe3f1 0%,#ff9fd0 42%,#d78bff 100%);--ice-a:#ff7ab8;--ice-b:#f3b8ff;--ice-c:#fff}
+:root[data-theme="light"]{--grad-ice:linear-gradient(100deg,#c2185b,#a01fc4 55%,#6a28c9);--ice-a:#c2185b;--ice-b:#a01fc4;--ice-c:#6a28c9}
+/* abertura com o mesmo fundo vivo da entrada, que se desfaz para baixo */
+.tv #bgfx{position:absolute;inset:0;width:100%;height:100%;z-index:0;-webkit-mask-image:linear-gradient(#000 45%,transparent);mask-image:linear-gradient(#000 45%,transparent)}
+.tv .iv-hero .hero-spotlight{display:none}
+.tv .iv-hero .iv-lead,.tv .iv-hero .iv-eyebrow{color:#fff}
+.tv .iv-hero .iv-title,.tv .iv-hero .iv-title *{color:#fff;background:none;-webkit-text-fill-color:#fff}
+/* tema claro: a abertura continua escura inteira e o topo fica claro, como nas páginas da Rizer */
+:root[data-theme="light"] .tv .iv-hero{background:#060309!important}
+:root[data-theme="light"] .tv .iv-hero .btn-ghost{color:#fff}
+:root[data-theme="light"] .tv .site-header:not(.scrolled){background:rgba(251,247,255,.94)}

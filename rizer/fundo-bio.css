@@ -1,0 +1,14 @@
+/* Fundo do link da bio (fumaça cinza + linhas do R) na home. Origem: sites-rizer/bio-rai.
+   Entra por cima de /rizer-flow-previa/rizer/fx/captura.css; formulário e textos continuam os mesmos. */
+.cp-fundo{background:radial-gradient(90% 60% at 70% 0,#34363c,#09090a 75%)} /* se o aparelho não abrir a fumaça */
+#bgfx{position:absolute;top:0;left:0;width:100%;height:100vh;height:100lvh;display:block}
+.cp-letreiro{display:none} /* a bio não tem o letreiro; por cima da fumaça ele suja */
+.cp-vidro{background:none!important}
+.cp-rlinhas .l1{stroke:rgba(255,255,255,.26)}
+.cp-rlinhas .l2{stroke:rgba(255,255,255,.12)}
+.cp-rlinhas .l3{stroke:rgba(255,255,255,.07)}
+.cp-rlinhas .l4{stroke-width:2.4}
+/* leitura por cima da fumaça */
+.cp-sub{color:rgba(240,242,247,.86)}
+.cp-painel{background:rgba(12,13,16,.86);backdrop-filter:none;-webkit-backdrop-filter:none}
+@media (prefers-reduced-motion:reduce){.cp-rfundo,.cp-rlinhas .l4{animation:none}}

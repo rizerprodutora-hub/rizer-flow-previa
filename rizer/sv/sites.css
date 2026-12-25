@@ -1,0 +1,50 @@
+/* Abertura da página de Sites: sites reais se montando no computador e no celular. Base: /rizer-flow-previa/rizer/sv/servico.css */
+.st-gira{display:block;position:relative}
+.st-gira b{display:block;font-weight:inherit;padding-bottom:.12em;margin-bottom:-.12em}
+.sv-js .st-gira{overflow:hidden}
+.sv-js .st-gira b{transition:transform .7s cubic-bezier(.23,1,.32,1)}
+.sv-js .st-gira b+b{position:absolute;left:0;top:0}
+.sv-js .st-gira b.dep{transform:translateY(115%);transition:none}
+.sv-js .st-gira b.foi{transform:translateY(-115%)}
+html:not(.sv-js) .st-gira b+b{display:none}
+.st-cena{position:relative;width:100%;container-type:inline-size;aspect-ratio:1/.86;perspective:1400px}
+.st-pc,.st-cel{position:absolute;transform-style:preserve-3d}
+.st-pc{left:0;right:-7%;top:0;transform:rotateY(-9deg) rotateX(3deg)}
+.st-cel{left:1%;bottom:0;width:31%;transform:rotateY(9deg) rotateX(2deg) translateZ(70px)}
+.st-moldura{background:#1b1c20;box-shadow:0 0 0 1px #4a4c53,0 40px 80px -30px #000}
+.st-pc .st-moldura{border-radius:16px;padding-bottom:1px}
+.st-cel .st-moldura{border-radius:28px;padding:6px}
+.st-barra{display:flex;align-items:center;gap:6px;height:32px;padding:0 13px}
+.st-barra i{width:9px;height:9px;border-radius:50%;background:#55585f}
+.st-barra span{margin-left:8px;min-height:18px;font-size:13px;line-height:18px;color:#c6cad3;white-space:nowrap}
+.sv-vivo .st-barra span:after{content:"";display:inline-block;width:1.5px;height:13px;margin-left:2px;vertical-align:-2px;background:#fff}
+.st-tela{position:relative;display:block}
+.st-pc .st-tela{aspect-ratio:1.6}.st-cel .st-tela{aspect-ratio:390/844}
+.st-fd{position:absolute;inset:0;overflow:hidden;border-radius:0 0 15px 15px;background:#101114}
+.st-cel .st-fd{border-radius:22px}
+.st-fd img,.st-tela noscript img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.st-pcs{position:absolute;inset:0;transform-style:preserve-3d}
+.st-pcs i{position:absolute;display:block;background-repeat:no-repeat;visibility:hidden;border-radius:6px;will-change:transform,opacity}
+@media(max-width:899px){.st-cena{margin-top:6px}.st-pc{right:-4%}.st-cel{width:33%}.st-barra{height:26px}.st-barra span{font-size:12px}.st-cel .st-moldura{border-radius:20px;padding:4px}.st-cel .st-fd{border-radius:16px}}
+@media(min-width:900px){.sv-hero h1.st-h{font-size:clamp(50px,5.3vw,78px)}}
+.st-moldura,.st-tela{transform-style:preserve-3d}.st-fd{isolation:isolate}.st-pcs{z-index:5}
+.st-pc{left:-2%;right:9%;transform:rotateY(8deg) rotateX(3deg)}.st-cel{left:auto;right:-3%;width:28%;transform:rotateY(-9deg) rotateX(2deg) translateZ(70px)}
+@media(max-width:899px){.st-pc{left:-3%;right:8%}.st-cel{left:auto;right:0;width:31%}}
+.fx-thread{display:none!important} /* a linha azul lateral não existe na referência */
+@media(min-width:900px){.st-pc{left:-5%;right:8%}}
+/* volume da moldura: borda de metal com luz de cima, espessura na lateral, vidro com reflexo e brilho atrás */
+.st-moldura{background:linear-gradient(168deg,#4b4e57 0,#24262c 16%,#141519 55%,#0c0d10 100%)}
+.st-pc .st-moldura{padding:0 5px 6px;border-radius:18px;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.55),inset 1.5px 0 0 rgba(255,255,255,.2),inset 0 -1px 0 rgba(255,255,255,.08),0 0 0 1px #050506,-1px 1px 0 1px #70747e,-2px 2px 0 1px #4a4d55,-4px 4px 0 1px #2c2e34,-6px 6px 0 1px #17181c,-8px 8px 0 0 #08090a,-16px 34px 40px -10px rgba(0,0,0,.75),-30px 80px 90px -30px #000}
+.st-pc .st-fd{border-radius:4px 4px 13px 13px;box-shadow:0 0 0 1px #000}
+.st-cel .st-moldura{box-shadow:inset 0 1.5px 0 rgba(255,255,255,.6),inset -1.5px 0 0 rgba(255,255,255,.28),0 0 0 1px #050506,1px 1px 0 1px #7d818b,2px 2px 0 1px #50535c,4px 3px 0 1px #2b2d33,5px 4px 0 1px #101114,-22px 26px 44px -8px rgba(0,0,0,.8),0 60px 70px -24px #000}
+.st-barra i{background:radial-gradient(circle at 35% 30%,#a3a7b1,#4b4e56 70%)}
+.st-tela:after{content:"";position:absolute;inset:0;z-index:6;pointer-events:none;border-radius:inherit;background:linear-gradient(112deg,rgba(255,255,255,.13) 0,rgba(255,255,255,.04) 24%,transparent 24.3%)}
+.st-cel .st-tela:after{border-radius:22px}
+.st-cena:before{content:"";position:absolute;left:2%;right:4%;top:4%;bottom:14%;background:radial-gradient(closest-side,rgba(196,204,222,.3),transparent);transform:translateZ(-90px)}
+/* celular um pouco menor e mais baixo, para não cobrir a foto do site */
+.st-cel{width:25%;right:-4%}
+@media(max-width:899px){.st-cel{width:26%;right:-1%}}
+/* abertura: camadas da animação */
+.st-s{position:absolute;inset:0;display:block;overflow:hidden}.st-fd .st-s .st-l{height:auto;bottom:auto;will-change:transform,opacity;opacity:0}
+.st-pcs{overflow:visible}.st-pcs>span{position:absolute;inset:0;transform-style:preserve-3d}.st-pcs i{visibility:visible;overflow:hidden}.st-pcs i img{position:absolute;max-width:none;display:block}
+.sv-js .st-barra span:after{content:"";display:inline-block;width:1.5px;height:13px;margin-left:2px;vertical-align:-2px;background:#fff}

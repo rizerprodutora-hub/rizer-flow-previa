@@ -1,0 +1,1 @@
+﻿Solte aqui as fotos e artes do portfólio (jpg, png ou webp). Rode node build.js e elas entram na seção Trabalhos da home, em ordem alfabética. O nome do arquivo vira a legenda (ex.: Casa Bella Restaurante.jpg). Tamanho ideal: 4:5 (800 x 1000 px), até 250 KB cada.

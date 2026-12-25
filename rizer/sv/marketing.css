@@ -1,0 +1,32 @@
+/* Primeira tela de Marketing e Social Media. Moldura do celular: /rizer-flow-previa/rizer/sv/sites.css */
+.mk-h span{display:block}
+@media(min-width:900px){.sv-hero h1.mk-h{font-size:clamp(46px,4.9vw,72px)}}
+.mk-cena{aspect-ratio:1/.98}
+.mk-cel{width:41%;right:1%;top:0;bottom:auto;transform:rotateY(-10deg) rotateX(2deg)}
+.mk-cel .st-fd{background:#0b0c0f}
+.mk-cel .st-tela{container-type:inline-size}
+.mk-rola{position:absolute;inset:0 0 auto}
+.mk-topo{height:58cqw;padding:7cqw 5cqw 0;color:#fff;text-align:left}
+.mk-topo p{margin:0}.mk-u{font-size:6.6cqw;line-height:1;font-weight:700;text-align:center}
+.mk-ft{margin-top:6cqw}.mk-ft>span{display:grid;place-items:center;width:18cqw;height:18cqw;border-radius:50%;background:#111;box-shadow:0 0 0 .8cqw #0b0c0f,0 0 0 1.7cqw #e23a7e}
+.mk-ft svg{height:9.5cqw;width:auto}
+.mk-ft p{margin-top:3.6cqw;font-size:4.4cqw;line-height:1.32;color:#c9ccd4}.mk-ft b{display:block;color:#fff;font-weight:700}
+.mk-g{display:grid;grid-template-columns:repeat(3,1fr);gap:.8cqw}
+.mk-g i{display:block;aspect-ratio:4/5;overflow:hidden}
+.st-cena .mk-g img{position:static;width:100%;height:100%;object-fit:cover;display:block}
+.mk-voo{position:absolute;inset:0;z-index:5;transform-style:preserve-3d;pointer-events:none}
+.mk-voo img{position:absolute;display:block;border-radius:3px;box-shadow:0 18px 40px -14px #000}
+.mk-c{position:absolute;aspect-ratio:4/5;border-radius:16px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2),0 34px 60px -22px #000;will-change:transform,opacity}
+.mk-c img{width:100%;height:100%;object-fit:cover;display:block}
+.mk-c:after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.45),inset 0 0 0 1px rgba(255,255,255,.16)}
+.mk-c1{left:13%;top:23%;width:42%;z-index:4;transform:translateZ(90px) rotateY(9deg)}
+.mk-c2{left:-4%;top:2%;width:31%;transform:translateZ(10px) rotate(-8deg)}
+.mk-c3{left:-5%;top:57%;width:30%;transform:translateZ(20px) rotate(7deg)}
+.mk-js .mk-c,.mk-js .mk-cel{visibility:hidden}.mk-on .mk-c,.mk-on .mk-cel{visibility:visible}
+@media(max-width:899px){.mk-cena{margin-top:10px}.mk-c{border-radius:11px}.mk-c2{left:0}.mk-c3{left:-1%}}
+.mk-hero .sv-bt1 span{padding-right:14px}.mk-hero .sv-bt{white-space:nowrap}
+.mk-topo{height:67cqw}
+@media(min-width:900px){.mk-hero .sv-ac{flex-wrap:wrap}}
+@media(max-width:899px){.sv-hero h1.mk-h{font-size:min(11.6vw,56px)}.mk-hero .sv-bt1{font-size:16px}}
+.mk-hero .sv-bt{flex-shrink:0}
+@media(min-width:900px){.mk-hero .sv-ac{display:flex;flex-wrap:wrap;max-width:none}.mk-hero .sv-ac .sv-bt{flex:0 0 auto;width:auto}.mk-hero .sv-bt2{padding-left:20px;padding-right:20px}}

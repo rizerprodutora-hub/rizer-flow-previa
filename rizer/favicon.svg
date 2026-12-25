@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 294 431">
+  <path d="M25.3732 70.5046V389.425L45.2306 430.243L74.5373 394.941V216.806V148.269L246.563 195.931L191.477 218.829L162.418 238.041L133.359 257.254L292.896 394.941L213.826 257.254L293.448 171.682L1.10303 1.10205L25.3732 70.5046Z" fill="url(#logoMarkGradA)"/>
+  <path d="M25.3042 69.1743V389.426L45.2307 429.692L67.3668 389.426V215.582V131.307L242.425 179.341L184.307 217.596L155.247 236.723L126.188 255.851L292.897 394.942L206.655 255.851L293.448 169.33L0 0L25.3042 69.1743Z" fill="url(#logoMarkGradB)"/>
+  <defs>
+    <linearGradient id="logoMarkGradA" x1="141.792" y1="139.736" x2="70.2797" y2="435.24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1917"/>
+      <stop offset="0.355" stop-color="#5F5F5F"/>
+      <stop offset="0.64" stop-color="#383838"/>
+      <stop offset="1" stop-color="#313131"/>
+    </linearGradient>
+    <linearGradient id="logoMarkGradB" x1="27.1255" y1="0.00160641" x2="221.525" y2="443.462" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D0D5E0"/>
+      <stop offset="0.195" stop-color="#F2F1F6"/>
+      <stop offset="0.585" stop-color="#D7D6DB"/>
+      <stop offset="0.78" stop-color="#9497A4"/>
+      <stop offset="1" stop-color="#909197"/>
+    </linearGradient>
+  </defs>
+</svg>

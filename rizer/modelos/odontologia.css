@@ -1,0 +1,53 @@
+/* Modelo: odontologia. Paleta menta + coral, serifa itálica; nada do azul escuro da Rizer. */
+:root { --bg: #e9f6ef; --ink: #0d4b3b; --mint: #bfe8d4; --coral: #ff7a5c; --tooth: #faf3de; --soft: rgba(13, 75, 59, 0.66); }
+body { background: var(--bg); color: var(--ink); }
+em { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; color: var(--coral); }
+.od-top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; padding: 14px clamp(18px, 5vw, 64px); background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: blur(10px); }
+.od-top nav { display: flex; align-items: center; gap: clamp(14px, 3vw, 32px); font-size: 0.92rem; }
+.od-top nav a:not(.od-btn) { opacity: 0.75; }
+.od-logo { display: flex; align-items: center; gap: 10px; font: 700 1.05rem 'Bricolage Grotesque', sans-serif; letter-spacing: -0.02em; }
+.od-logo i { width: 22px; height: 22px; border-radius: 50% 50% 46% 46% / 40% 40% 60% 60%; background: var(--coral); }
+.od-btn { display: inline-block; padding: 11px 20px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 600; font-size: 0.92rem; transition: translate 0.3s; }
+.od-btn.big { padding: 16px 30px; font-size: 1.02rem; background: var(--coral); color: #2b0f08; }
+.od-link { font-weight: 600; text-decoration: underline; text-underline-offset: 5px; }
+.od-hero { overflow-x: clip; display: grid; grid-template-columns: 1.05fr 0.95fr; align-items: center; gap: clamp(20px, 5vw, 72px); padding: clamp(36px, 7vw, 96px) clamp(18px, 5vw, 64px) clamp(40px, 6vw, 80px); min-height: 78vh; }
+.od-eyebrow { font: 500 0.74rem 'DM Mono', monospace; letter-spacing: 0.14em; color: var(--soft); }
+.od-hero h1 { margin: 16px 0 20px; font: 800 clamp(2.6rem, 7.2vw, 5.6rem)/0.98 'Bricolage Grotesque', sans-serif; letter-spacing: -0.045em; text-wrap: balance; }
+.od-hero h1 em { font-size: 1.12em; letter-spacing: -0.01em; }
+.od-lead { max-width: 46ch; font-size: 1.1rem; line-height: 1.55; color: var(--soft); }
+.od-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 30px; }
+.od-stage { position: relative; display: grid; place-items: center; aspect-ratio: 1; max-width: 520px; margin-inline: auto; width: 100%; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #fff, var(--mint) 70%); }
+.od-badge { position: absolute; inset: -6%; width: 112%; animation: od-spin 22s linear infinite; }
+.od-badge text { font: 500 11.5px 'DM Mono', monospace; letter-spacing: 0.22em; fill: var(--ink); }
+.od-tooth { width: 58%; filter: drop-shadow(0 26px 30px rgba(13, 75, 59, 0.28)); animation: od-bob 6s ease-in-out infinite; }
+.od-tooth path:first-child { fill: var(--tooth); stroke: rgba(13, 75, 59, 0.16); stroke-width: 2; transition: fill 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+.od-tooth .shine { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; opacity: 0.85; }
+.od-tone { position: absolute; bottom: 7%; left: 50%; translate: -50% 0; white-space: nowrap; padding: 8px 16px; border-radius: 999px; background: #fff; font-size: 0.86rem; }
+.od-tone small { opacity: 0.6; }
+.od-guide, .od-treat, .od-book { padding: clamp(40px, 7vw, 96px) clamp(18px, 5vw, 64px); }
+.od-guide h2, .od-treat h2 { font: 800 clamp(1.9rem, 4.4vw, 3.3rem)/1.02 'Bricolage Grotesque', sans-serif; letter-spacing: -0.04em; text-wrap: balance; }
+.od-swatches { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+.od-swatches button { display: grid; justify-items: center; gap: 8px; padding: 0; border: 0; background: none; color: inherit; font: 600 0.8rem 'DM Mono', monospace; }
+.od-swatches i { width: clamp(58px, 9vw, 84px); aspect-ratio: 0.8; border-radius: 40% 40% 46% 46% / 30% 30% 70% 70%; background: var(--c); box-shadow: inset 0 0 0 2px rgba(13, 75, 59, 0.16); transition: translate 0.5s cubic-bezier(0.34, 1.6, 0.64, 1), box-shadow 0.3s; }
+.od-swatches button:hover i { translate: 0 -6px; }
+.od-swatches button[aria-checked='true'] i { translate: 0 -10px; box-shadow: inset 0 0 0 2px var(--coral), 0 14px 22px -10px rgba(13, 75, 59, 0.5); }
+.od-swatches button:focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; border-radius: 12px; }
+.od-note { margin-top: 22px; max-width: 56ch; font-size: 0.92rem; color: var(--soft); }
+.od-treat { background: var(--ink); color: #eafaf2; }
+.od-treat em { color: var(--coral); }
+.od-treat ul { margin-top: 28px; border-top: 1px solid rgba(255, 255, 255, 0.18); }
+.od-treat li { border-bottom: 1px solid rgba(255, 255, 255, 0.18); }
+.od-treat summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; cursor: pointer; list-style: none; font: 700 clamp(1.3rem, 3.2vw, 2.1rem) 'Bricolage Grotesque', sans-serif; letter-spacing: -0.03em; transition: padding-left 0.4s cubic-bezier(0.34, 1.4, 0.64, 1), color 0.3s; }
+.od-treat summary::-webkit-details-marker { display: none; }
+.od-treat summary:hover { padding-left: 16px; color: var(--coral); }
+.od-treat summary i { flex: none; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: rgba(255, 255, 255, 0.12); font-style: normal; font-size: 1.4rem; transition: rotate 0.4s, background 0.3s; }
+.od-treat details[open] summary i { rotate: 45deg; background: var(--coral); color: #2b0f08; }
+.od-treat details p { max-width: 58ch; padding: 0 0 24px; line-height: 1.6; opacity: 0.85; }
+.od-book { display: grid; justify-items: center; gap: 24px; text-align: center; }
+.od-book h2 { font: 800 clamp(2.2rem, 6vw, 4.6rem)/1 'Bricolage Grotesque', sans-serif; letter-spacing: -0.045em; text-wrap: balance; }
+.od-book h2 em { font-size: 1.1em; }
+.od-book { padding-bottom: 120px; }
+@keyframes od-spin { to { rotate: 360deg; } }
+@keyframes od-bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -12px; } }
+@media (max-width: 820px) { .od-hero { grid-template-columns: 1fr; min-height: 0; } .od-stage { max-width: 380px; } .od-top nav a:not(.od-btn) { display: none; } }
+@media (prefers-reduced-motion: reduce) { .od-badge, .od-tooth { animation: none; } }

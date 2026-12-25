@@ -1,0 +1,55 @@
+/* Seção de vendas (/ofertas e /ofertas/<oferta>). Em cima de rai.css + curso.css + black.css.
+   Base preto, branco e prata; azul da marca Rizer como destaque. */
+
+.o-top-nav { display: none; }
+@media (min-width: 760px) {
+  .o-top-nav { display: flex; gap: 22px; margin-left: auto; margin-right: 18px; }
+  .o-top-nav a { color: var(--texto-2); font: 500 14px var(--fonte); }
+  .o-top-nav a:hover { color: var(--texto); }
+}
+.o-hero .c-hero-act .c-btn-ghost { width: 100%; }
+.o-badge-black { background: var(--degrade); color: #fff; }
+
+/* dores: mesma caixa do "para quem é", com x */
+.o-pain .i { color: #ff6b6b; }
+.c-whos .o-pain li .i { background: rgba(255, 107, 107, .12); }
+.c-card h3 { font-size: 1.1rem; }
+
+/* prova real */
+.o-proof { margin-top: 32px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.o-proof-item { display: grid; gap: 10px; border-radius: 22px; padding: 10px; background: rgba(255, 255, 255, .035); box-shadow: inset 0 0 0 1px var(--linha); color: var(--texto); transition: box-shadow 200ms, translate 200ms var(--suave); }
+a.o-proof-item:hover { box-shadow: inset 0 0 0 1px var(--linha-2); translate: 0 -2px; }
+.o-proof-img { display: block; aspect-ratio: 4 / 5; border-radius: 14px; overflow: hidden; background: var(--bg-3); }
+.o-proof-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.o-proof-none { display: grid; place-content: center; width: 100%; height: 100%; color: var(--texto-3); background: radial-gradient(70% 60% at 30% 20%, rgba(var(--marca-rgb), .25), transparent 70%), var(--bg-3); }
+.o-proof-none .i { width: 44px; height: 44px; }
+.o-proof-cap { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 4px 4px; font-size: 13.5px; font-weight: 600; line-height: 1.35; }
+.o-proof-cap .i { width: 16px; height: 16px; flex: none; color: var(--texto-3); }
+@media (min-width: 960px) { .o-proof { grid-template-columns: repeat(4, 1fr); } }
+
+.o-more { text-align: center; margin-top: 26px; }
+.o-more a, .c-final .c-note a, .o-help p a, .page-ofertas .c-note a { color: var(--marca-texto); }
+
+/* página que reúne as ofertas */
+.o-who { margin-top: 30px; display: grid; gap: 10px; width: 100%; max-width: 560px; margin-left: auto; margin-right: auto; }
+.o-who-btn { display: grid; gap: 4px; padding: 18px 20px; border-radius: 20px; text-align: left; background: rgba(255, 255, 255, .05); box-shadow: inset 0 0 0 1px var(--linha-2); transition: box-shadow 200ms, translate 200ms var(--suave); }
+.o-who-btn:hover { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .3); translate: 0 -2px; }
+.o-who-btn b { font: 600 1.15rem/1.2 var(--display); letter-spacing: -.02em; color: var(--texto); }
+.o-who-btn small { color: var(--texto-2); font-size: 14px; }
+@media (min-width: 640px) { .o-who { grid-template-columns: 1fr 1fr; } }
+
+.o-group-t { margin: 0 0 18px; font: 600 12.5px/1 var(--fonte); letter-spacing: .14em; text-transform: uppercase; color: var(--texto-3); }
+.o-grid { display: grid; gap: 12px; }
+.o-card { display: grid; gap: 10px; align-content: start; padding: 24px 22px; border-radius: 24px; background: rgba(255, 255, 255, .035); box-shadow: inset 0 0 0 1px var(--linha-2); color: var(--texto); transition: box-shadow 200ms, translate 200ms var(--suave); }
+.o-card:hover { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .28); translate: 0 -2px; }
+.o-card b { font: 600 clamp(1.35rem, 1.15rem + .8vw, 1.6rem)/1.12 var(--display); letter-spacing: -.035em; background: var(--prata); -webkit-background-clip: text; background-clip: text; color: transparent; padding-top: .05em; }
+.o-card-p { color: var(--texto-2); font-size: 14.5px; }
+.o-card-go { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; font-weight: 600; font-size: 15px; color: var(--marca-texto); }
+.o-card-go .i { width: 17px; height: 17px; }
+@media (min-width: 760px) { .o-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) { .o-grid { grid-template-columns: repeat(3, 1fr); } }
+.page-ofertas #empresas { padding-bottom: 0; }
+
+.o-help { display: grid; gap: 18px; align-items: center; padding: 26px 22px; border-radius: 26px; background: rgba(255, 255, 255, .035); box-shadow: inset 0 0 0 1px var(--linha-2); }
+.o-help p { margin: 8px 0 0; color: var(--texto-2); font-size: 15.5px; line-height: 1.55; }
+@media (min-width: 760px) { .o-help { grid-template-columns: 1fr auto; padding: 32px 36px; } .o-help .c-btn { width: auto; } }
