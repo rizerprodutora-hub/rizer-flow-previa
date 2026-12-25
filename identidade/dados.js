@@ -25,12 +25,12 @@ window.DADOS={
  /* oficial:true = valor que já está publicado em rizeroficial.com/identidade-visual.html
     preco:null   = aparece "a combinar" */
  pacotes:[
-  {id:'vetor',nome:'Só vetorizar',para:'Sua logo é boa, o arquivo é que é ruim.',preco:null,itens:['A mesma logo, redesenhada à mão em vetor','Fundo transparente','Arquivos para gráfica e para internet']},
-  {id:'variacoes',nome:'Vetor + variações',para:'Para usar a logo em qualquer lugar sem improviso.',preco:null,itens:['Tudo de “Só vetorizar”','Versão principal e símbolo','Versão em uma cor','Versões para fundo claro e escuro']},
+  {id:'vetor',nome:'Só vetorizar',para:'Sua logo é boa, o arquivo é que é ruim.',preco:'R$ 100',nota:'',prazo:'Prazo combinado no WhatsApp',itens:['A mesma logo, redesenhada à mão em vetor','Fundo transparente','Arquivos para gráfica e para internet']},
+  {id:'variacoes',nome:'Vetor + variações',para:'Para usar a logo em qualquer lugar sem improviso.',preco:'R$ 150',nota:'',prazo:'Prazo combinado no WhatsApp',itens:['Tudo de “Só vetorizar”','Versão principal e símbolo','Versão em uma cor','Versões para fundo claro e escuro']},
   {id:'identidade',nome:'Identidade completa',para:'Para sair com a marca pronta.',niveis:[
     {id:'essencial',nome:'Essencial',preco:'R$ 997',nota:'no Pix ou 10x de R$ 119',prazo:'3 a 5 dias úteis',oficial:true,itens:['Símbolo e logotipo em vetor','Paleta de cores e tipografia','Manual rápido da marca em PDF','Bio e capas de destaque','Template de apresentação']},
     {id:'premium',nome:'Premium',preco:'R$ 1.797',nota:'no Pix ou 10x de R$ 215',prazo:'5 a 8 dias úteis',oficial:true,motion:true,itens:['Nome, história e tom de voz da marca','Símbolo e variações em vetor','Cores, tipografia e manual completo','Mockups de aplicação','Templates de posts, stories e apresentação','Animação da logo com IA']},
     {id:'elite',nome:'Elite',preco:'R$ 2.497',nota:'no Pix ou 12x de R$ 249',prazo:'8 a 12 dias úteis',oficial:true,motion:true,itens:['Tudo do Premium, com tipografia personalizada','Papelaria completa','Site institucional e link na bio','O que gravar e postar','Análise de mercado e concorrentes','Suporte estendido depois da entrega']}]},
-  {id:'motion',nome:'Só o motion',para:'Você já tem a logo e quer ela em movimento.',preco:null,itens:['Logo animada no estilo que você escolheu','Para abrir vídeo, reel e apresentação','Com som, se quiser']}
+  {id:'motion',nome:'Só o motion',para:'Você já tem a logo e quer ela em movimento.',preco:'R$ 200',nota:'',prazo:'Prazo combinado no WhatsApp',itens:['Logo animada no estilo que você escolheu','Para abrir vídeo, reel e apresentação','Com som, se quiser']}
  ]
 };
